@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="14.3.0-XS">
+  <zoom_level>16</zoom_level>
+  <element>
+    <id>Entity</id>
+    <coordinates>
+      <x>256</x>
+      <y>256</y>
+      <w>176</w>
+      <h>128</h>
+    </coordinates>
+    <panel_attributes>Учебный план
+--
+Семестр
+Год
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Entity</id>
+    <coordinates>
+      <x>560</x>
+      <y>480</y>
+      <w>176</w>
+      <h>128</h>
+    </coordinates>
+    <panel_attributes>Часы
+--
+Количество </panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Entity</id>
+    <coordinates>
+      <x>1008</x>
+      <y>448</y>
+      <w>208</w>
+      <h>128</h>
+    </coordinates>
+    <panel_attributes>Нагрузка
+--
+Статус</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Entity</id>
+    <coordinates>
+      <x>240</x>
+      <y>480</y>
+      <w>176</w>
+      <h>128</h>
+    </coordinates>
+    <panel_attributes>Поток
+--
+Название
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Entity</id>
+    <coordinates>
+      <x>1072</x>
+      <y>672</y>
+      <w>176</w>
+      <h>128</h>
+    </coordinates>
+    <panel_attributes>Преподаватель
+--
+ФИО
+Ставка
+Должность
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Entity</id>
+    <coordinates>
+      <x>896</x>
+      <y>240</y>
+      <w>176</w>
+      <h>128</h>
+    </coordinates>
+    <panel_attributes>Кафедра
+--
+Назваание
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Entity</id>
+    <coordinates>
+      <x>224</x>
+      <y>720</y>
+      <w>176</w>
+      <h>128</h>
+    </coordinates>
+    <panel_attributes>Группа
+--
+Номер
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Entity</id>
+    <coordinates>
+      <x>560</x>
+      <y>256</y>
+      <w>176</w>
+      <h>128</h>
+    </coordinates>
+    <panel_attributes>Предмет
+--
+Название</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Entity</id>
+    <coordinates>
+      <x>544</x>
+      <y>704</y>
+      <w>192</w>
+      <h>128</h>
+    </coordinates>
+    <panel_attributes>Вид занятий
+--
+Название
+Норматив часов</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Entity</id>
+    <coordinates>
+      <x>256</x>
+      <y>32</y>
+      <w>176</w>
+      <h>128</h>
+    </coordinates>
+    <panel_attributes>Специальность
+--
+Название</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>320</x>
+      <y>144</y>
+      <w>48</w>
+      <h>144</h>
+    </coordinates>
+    <panel_attributes>lt=+-&lt;</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;70.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>416</x>
+      <y>320</y>
+      <w>176</w>
+      <h>48</h>
+    </coordinates>
+    <panel_attributes>lt=+-&lt;</panel_attributes>
+    <additional_attributes>10.0;10.0;90.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>624</x>
+      <y>368</y>
+      <w>48</w>
+      <h>144</h>
+    </coordinates>
+    <panel_attributes>lt=+-&lt;</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;70.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>624</x>
+      <y>592</y>
+      <w>48</w>
+      <h>144</h>
+    </coordinates>
+    <panel_attributes>lt=+-&lt;</panel_attributes>
+    <additional_attributes>10.0;70.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>400</x>
+      <y>528</y>
+      <w>192</w>
+      <h>48</h>
+    </coordinates>
+    <panel_attributes>lt=+-&lt;</panel_attributes>
+    <additional_attributes>10.0;10.0;100.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>288</x>
+      <y>592</y>
+      <w>64</w>
+      <h>160</h>
+    </coordinates>
+    <panel_attributes>lt=+-&lt;</panel_attributes>
+    <additional_attributes>20.0;10.0;10.0;80.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>720</x>
+      <y>288</y>
+      <w>208</w>
+      <h>64</h>
+    </coordinates>
+    <panel_attributes>lt=+-&lt;</panel_attributes>
+    <additional_attributes>110.0;10.0;10.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>976</x>
+      <y>352</y>
+      <w>144</w>
+      <h>128</h>
+    </coordinates>
+    <panel_attributes>lt=+-&lt;</panel_attributes>
+    <additional_attributes>10.0;10.0;70.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>720</x>
+      <y>496</y>
+      <w>320</w>
+      <h>80</h>
+    </coordinates>
+    <panel_attributes>lt=+0-+&lt;</panel_attributes>
+    <additional_attributes>10.0;30.0;180.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1088</x>
+      <y>560</y>
+      <w>96</w>
+      <h>144</h>
+    </coordinates>
+    <panel_attributes>lt=+-&lt;</panel_attributes>
+    <additional_attributes>40.0;70.0;10.0;10.0</additional_attributes>
+  </element>
+</diagram>
